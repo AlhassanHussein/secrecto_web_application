@@ -1,5 +1,5 @@
 
-## WHAT IS SECRETO
+## WHAT IS SECRETO "Monolithic Application"
 
 Secreto is a privacy-first web application designed for honest, unfiltered, and anonymous communication. In a world where people often hold back their thoughts, this platform provides a safe space for anyone to share truths, secrets, or constructive feedback without revealing their identity.
 🚀 Key Features
@@ -92,6 +92,7 @@ Start the development server using Uvicorn:
 ```bash
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
+
 
 
 
