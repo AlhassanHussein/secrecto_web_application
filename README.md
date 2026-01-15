@@ -24,10 +24,12 @@ pip install -r requirements.txt
 
 ## Run the Application
 
+make sure you are inside backend/
 Start the development server using Uvicorn:
 
 ```bash
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
+
 
 
