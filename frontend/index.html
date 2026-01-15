@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secreto</title>
+  <style>
+    :root {
+      --messenger-blue: #0084ff;
+      --messenger-gradient: linear-gradient(135deg, #0084ff, #a033ff);
+      --bg-white: #ffffff;
+      --text-black: #050505;
+      --text-gray: #65676b;
+      --secondary-gray: #f0f2f5;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 400px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Minimalist Icon */
+    .brand-icon {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-black);
+      margin: 0;
+      letter-spacing: -0.5px;
+    }
+
+    /* Simple cannot read text */
+    .hint-text {
+      font-size: 0.9rem;
+      color: var(--text-gray);
+      margin-top: 8px;
+      margin-bottom: 40px;
+      opacity: 0.6; /* Making it subtle/harder to read for aesthetic */
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .btn {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: transform 0.1s ease, background 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-login {
+      background: var(--messenger-gradient);
+      color: white;
+    }
+
+    .btn-signup {
+      background-color: var(--secondary-gray);
+      color: var(--text-black);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- SVG Icon -->
+    <svg class="brand-icon" viewBox="0 0 24 24" fill="none" xmlns="www.w3.org">
+      <path d="M12 2C6.477 2 2 6.145 2 11.258C2 14.17 3.433 16.774 5.683 18.527V22L8.988 20.186C9.946 20.454 10.957 20.603 12 20.603C17.523 20.603 22 16.458 22 11.258C22 6.145 17.523 2 12 2Z" fill="url(#grad1)"/>
+      <defs>
+        <linearGradient id="grad1" x1="2" y1="2" x2="22" y2="20.603" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#0084ff"/>
+          <stop offset="1" stop-color="#a033ff"/>
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <h1>Say what you can not say</h1>
+    <p class="hint-text">simple can not read</p>
+
+    <div class="actions">
+      <a href="login.html" class="btn btn-login">Log In</a>
+      <a href="signup.html" class="btn btn-signup">Create Account</a>
+    </div>
+  </div>
+
+</body>
+</html>

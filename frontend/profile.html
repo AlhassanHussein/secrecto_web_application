@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Profile | Secreto</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<style>
+:root{
+  --primary:#1877f2; /* Messenger blue */
+  --bg:#e4e6eb;      /* Light gray background */
+  --card-bg:#ffffff;  /* White card */
+  --text:#050505;     /* Main text */
+  --muted:#65676b;    /* Secondary text */
+  --border:#d8d8d8;   /* Light border */
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(to bottom, #f0f2f5, #e4e6eb);
+  display:flex;
+  justify-content:center;
+  padding:0;
+}
+
+.app{
+  width:100%;
+  max-width:400px;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  padding:16px;
+  min-height:100vh;
+  position:relative;
+  box-sizing:border-box;
+}
+
+/* Profile Card */
+.card{
+  background:var(--card-bg);
+  border-radius:20px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:16px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.12);
+  margin-top:40px;
+}
+
+/* Avatar */
+.avatar{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+  background:var(--primary);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.avatar svg{
+  width:36px;
+  height:36px;
+  stroke:#fff;
+}
+
+/* User info */
+.user-info{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+}
+
+.user-info span{
+  font-size:16px;
+  color:var(--text);
+}
+
+.user-info .muted{
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* Logout button */
+.logout{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#ef4444;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  margin-top:12px;
+  transition:.15s;
+}
+
+.logout:hover{
+  opacity:0.9;
+}
+
+.logout svg{
+  width:20px;
+  height:20px;
+  stroke:#fff;
+}
+
+/* Bottom Navigation */
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  max-width:400px;
+  margin:0 auto;
+  display:flex;
+  justify-content:space-around;
+  background:#fff;
+  border-top:1px solid var(--border);
+  padding:8px 0;
+  border-radius:12px 12px 0 0;
+  z-index:10;
+}
+
+.bottom-nav a{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:var(--muted);
+  font-size:12px;
+  text-decoration:none;
+}
+
+.bottom-nav a.active{
+  color:var(--primary);
+}
+
+.bottom-nav a span{
+  margin-top:2px;
+}
+
+/* Make card scrollable if screen small */
+@media(max-height:600px){
+  .app{
+    padding-bottom:60px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="card">
+    <div class="avatar">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 12a4 4 0 100-8 4 4 0 000 8zm6 8a6 6 0 00-12 0"/>
+      </svg>
+    </div>
+
+    <div class="user-info">
+      <span id="profileUsername">Loading...</span>
+      <span id="profileContact" class="muted">Loading...</span>
+    </div>
+
+    <button class="logout" id="logoutBtn">
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h6a2 2 0 012 2v1"/>
+      </svg>
+      Logout
+    </button>
+  </div>
+</div>
+
+<nav class="bottom-nav">
+
+  <a href="search.html">🔍<span>Search</span></a>
+  <a href="inbox.html">💬<span>Inbox</span></a>
+  <a href="favorites.html">❤️<span>Liked</span></a>
+  <a href="profile.html" class="active">👤<span>Profile</span></a>
+  
+</nav>
+
+<script src="js/profile.js"></script>
+
+</body>
+</html>
